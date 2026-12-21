@@ -120,7 +120,7 @@ Untuk setiap variasi sertakan prompt gambar, gerakan, kamera, durasi 5-8 detik, 
 
 IDE: ${idea}
 SUBJEK: ${product_or_subject ?? "Sesuai ide"}
-DURASI: ${Math.max(5, Math.min(duration_seconds ?? 8, 15))} detik
+DURASI: ${Math.max(5, Math.min(duration_seconds ?? 120, 180))} detik
 FORMAT: Vertikal 9:16
 GAYA: ${STYLE}
 
